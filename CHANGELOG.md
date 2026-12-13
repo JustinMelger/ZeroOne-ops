@@ -5,6 +5,13 @@ Naming note:
 - current product brand: `ZeroOne Ops`
 - current technical release slug: `zeroone-ops`
 - historical entries below still reference older repository and tag names where they were originally published
+## [1.1.3](https://github.com/JustinMelger/ZeroOne-ops/compare/zeroone-ops-v1.1.2...zeroone-ops-v1.1.3) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update python dependencies ([#502](https://github.com/JustinMelger/ZeroOne-ops/issues/502)) ([c3fb800](https://github.com/JustinMelger/ZeroOne-ops/commit/c3fb8006f4766a869b98f45dc1859d4f611f3948))
+
 ## [1.1.2](https://github.com/JustinMelger/ZeroOne-ops/compare/zeroone-ops-v1.1.1...zeroone-ops-v1.1.2) (2026-11-28)
 
 
