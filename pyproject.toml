@@ -50,7 +50,7 @@ exclude-newer = "7 days"
 [dependency-groups]
 docs = [
   "pymdown-extensions>=13.1.2",
-  "zensical>=0.1.4,<0.2",
+  "zensical>=0.1.5,<0.2",
 ]
 dev = [
   { include-group = "docs" },
