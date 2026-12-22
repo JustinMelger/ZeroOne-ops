@@ -9,12 +9,12 @@ dependencies = [
   "httpx>=0.29.0",
   "mako>=1.4.3",
   "markdown-it-py>=4.3.0",
-  "mlflow-tracing>=3.18.0",
-  "openai>=3.60.0",
+  "mlflow-tracing>=3.18.1",
+  "openai>=3.69.1",
   "pydantic>=2.14.4",
   "python-dotenv>=1.2.4",
   "typer>=0.29.3",
-  "urllib3==2.8.0",
+  "urllib3==2.8.1",
 ]
 
 [project.scripts]
@@ -50,7 +50,7 @@ exclude-newer = "7 days"
 [dependency-groups]
 docs = [
   "pymdown-extensions>=13.1.2",
-  "zensical>=0.1.4,<0.2",
+  "zensical>=0.1.6,<0.2",
 ]
 dev = [
   { include-group = "docs" },
@@ -58,12 +58,12 @@ dev = [
   "import-linter>=2.17",
   "pre-commit>=4.7.0",
   "mypy>=2.4.1",
-  "pip==26.3",
+  "pip==26.3.1",
   "pip-audit>=2.10.1",
   "pytest>=9.2.0",
   "pytest-cov>=7.1.0",
-  "pyyaml>=6.0.4",
-  "ruff>=0.17.6",
+  "pyyaml>=6.0.5",
+  "ruff>=0.17.7",
 ]
 
 [tool.ruff]
